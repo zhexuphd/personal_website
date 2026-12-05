@@ -516,3 +516,17 @@ footer {
   display:none;
   font-family: monospace;
 }
+
+body a,
+body a:visited,
+body a:hover,
+body header ul a,
+body header ul a:hover,
+body .social-icons a {
+  color: #b509ac !important;
+}
+
+strong,
+b {
+  color: #000000 !important;
+}
