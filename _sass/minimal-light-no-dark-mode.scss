@@ -555,3 +555,32 @@ h6 {
 body {
   font-weight: 300 !important;
 }
+
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+  margin-bottom: 22px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.site-nav a {
+  padding: 7px 12px;
+  border-radius: 18px;
+  color: #b509ac !important;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  background: #f7e8f6;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 60px;
+}
